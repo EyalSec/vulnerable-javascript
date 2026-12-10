@@ -5,7 +5,7 @@
 #
 # The app is deliberately insecure. Publish the port on 127.0.0.1 only, as
 # above, and never serve it from a domain you care about.
-FROM python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 WORKDIR /app
 COPY . .
